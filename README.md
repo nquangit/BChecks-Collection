@@ -2,7 +2,7 @@
 
 ## Overview
 
-BChecks for BurpSuite Professional is a simple Git repository that submodules all repositories from the [BChecks-Collection](https://github.com/emadshanab/BChecks-Collection). This collection includes various BChecks scripts designed to enhance security testing with BurpSuite.
+Upstream sources for a curated Burp Suite Pro BCheck kit. Since 2026-12-13 only maintained repositories are tracked: PortSwigger/BChecks, PortSwigger/bambdas (Bambdas + Java custom scan checks), KaustubhRai/bchecks and MrW0l05zyn/bchecks. The 21 inactive repositories originally taken from the [BChecks-Collection](https://github.com/emadshanab/BChecks-Collection) were removed; their useful checks live in the kit.
 
 > Use with the [BCheck Helper](https://portswigger.net/bappstore/41274be469184a56b06d6a791ce8a9ce) BurpSuite Extension.
 
